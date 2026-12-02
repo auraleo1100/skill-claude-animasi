@@ -1,0 +1,638 @@
+{
+  "cartoon-3d-short/templates/audio/dsp.py": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642132,
+    "ast_hash": "e11834c34a14a41bef7435be298d739c",
+    "semantic_hash": "e11834c34a14a41bef7435be298d739c"
+  },
+  "cartoon-3d-short/templates/audio/instruments.py": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642197,
+    "ast_hash": "d4874acb9174d323bf8e629725153c0d",
+    "semantic_hash": "d4874acb9174d323bf8e629725153c0d"
+  },
+  "cartoon-3d-short/templates/audio/mix.py": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642225,
+    "ast_hash": "4c4b7a516ddc537e30d2179d4d683f5f",
+    "semantic_hash": "4c4b7a516ddc537e30d2179d4d683f5f"
+  },
+  "cartoon-3d-short/templates/audio/music.py": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.364224,
+    "ast_hash": "b967b10681e7f99926f58187597db90b",
+    "semantic_hash": "b967b10681e7f99926f58187597db90b"
+  },
+  "cartoon-3d-short/templates/audio/sfx.py": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642254,
+    "ast_hash": "a4877c8192e5bc4d550cf5daecfdedb0",
+    "semantic_hash": "a4877c8192e5bc4d550cf5daecfdedb0"
+  },
+  "cartoon-3d-short/templates/audio/sfx_gen.py": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642266,
+    "ast_hash": "e29c42da5de2e92142033988640b31da",
+    "semantic_hash": "e29c42da5de2e92142033988640b31da"
+  },
+  "cartoon-3d-short/templates/audio/timeline.py": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642278,
+    "ast_hash": "4bcf5baf5c5f75dc84662d0c6b011ac1",
+    "semantic_hash": "4bcf5baf5c5f75dc84662d0c6b011ac1"
+  },
+  "cartoon-3d-short/templates/bridge/Bridge.tsx": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.364229,
+    "ast_hash": "30ae6fb07e8c5f0645bc90b1e530b5e9",
+    "semantic_hash": "30ae6fb07e8c5f0645bc90b1e530b5e9"
+  },
+  "cartoon-3d-short/templates/bridge/build.ts": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.36423,
+    "ast_hash": "e4bc17560c71fa50229e87313767b93d",
+    "semantic_hash": "e4bc17560c71fa50229e87313767b93d"
+  },
+  "cartoon-3d-short/templates/bridge/cardshade.ts": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642309,
+    "ast_hash": "67f34907558dea57540d3aae712cbc7c",
+    "semantic_hash": "67f34907558dea57540d3aae712cbc7c"
+  },
+  "cartoon-3d-short/templates/bridge/cast.ts": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642323,
+    "ast_hash": "85511370389c1595ae20f575fbb0c562",
+    "semantic_hash": "85511370389c1595ae20f575fbb0c562"
+  },
+  "cartoon-3d-short/templates/bridge/grade.ts": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642335,
+    "ast_hash": "02e3f7e9c7fd49e2fdce0b1ad2d13799",
+    "semantic_hash": "02e3f7e9c7fd49e2fdce0b1ad2d13799"
+  },
+  "cartoon-3d-short/templates/bridge/ink.ts": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642344,
+    "ast_hash": "4094eb732370b118e21406a8ba281bb2",
+    "semantic_hash": "4094eb732370b118e21406a8ba281bb2"
+  },
+  "cartoon-3d-short/templates/bridge/lensblur.ts": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642354,
+    "ast_hash": "cd2910be8cb78070355ac907183ae4b0",
+    "semantic_hash": "cd2910be8cb78070355ac907183ae4b0"
+  },
+  "cartoon-3d-short/templates/bridge/lights.ts": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.364237,
+    "ast_hash": "9b63c4ebe4a39b434fb0c2026b5964d4",
+    "semantic_hash": "9b63c4ebe4a39b434fb0c2026b5964d4"
+  },
+  "cartoon-3d-short/templates/bridge/paint.ts": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642383,
+    "ast_hash": "b497b5128fae1d3afd113fb24cd66112",
+    "semantic_hash": "b497b5128fae1d3afd113fb24cd66112"
+  },
+  "cartoon-3d-short/templates/bridge/shade.ts": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642395,
+    "ast_hash": "84dfa610f5010eea30f85419b124a978",
+    "semantic_hash": "84dfa610f5010eea30f85419b124a978"
+  },
+  "cartoon-3d-short/templates/bridge/story.ts": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642406,
+    "ast_hash": "553694548e3a1231d32d2540431db758",
+    "semantic_hash": "553694548e3a1231d32d2540431db758"
+  },
+  "cartoon-3d-short/templates/bridge/toon.ts": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642416,
+    "ast_hash": "9a0894343c126de5c8632ada03180ace",
+    "semantic_hash": "9a0894343c126de5c8632ada03180ace"
+  },
+  "cartoon-3d-short/templates/bridge/world.ts": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642428,
+    "ast_hash": "d063798f5e21fb9cc670fe4efcc3a5ff",
+    "semantic_hash": "d063798f5e21fb9cc670fe4efcc3a5ff"
+  },
+  "cartoon-3d-short/templates/sandbox_index_example.tsx": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642437,
+    "ast_hash": "0c660875d63f985d154fe7a3511d831c",
+    "semantic_hash": "0c660875d63f985d154fe7a3511d831c"
+  },
+  "cartoon-3d-short/templates/scripts/bridge-stills.mjs": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.364245,
+    "ast_hash": "b50f04332925aaaeb14b56c257805893",
+    "semantic_hash": "b50f04332925aaaeb14b56c257805893"
+  },
+  "cartoon-3d-short/templates/scripts/bridge_merge.py": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642466,
+    "ast_hash": "69932646895ac247fd0c1a51c7b14e15",
+    "semantic_hash": "69932646895ac247fd0c1a51c7b14e15"
+  },
+  "cartoon-3d-short/templates/scripts/bridge_shots.py": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642476,
+    "ast_hash": "b492b3cc16d726e911406d0b68f4a2b0",
+    "semantic_hash": "b492b3cc16d726e911406d0b68f4a2b0"
+  },
+  "cartoon-3d-short/templates/scripts/sbs_sheet.py": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642488,
+    "ast_hash": "421d597a7eb7cecea2c7bfad2bf11e8d",
+    "semantic_hash": "421d597a7eb7cecea2c7bfad2bf11e8d"
+  },
+  "cartoon-3d-short/templates/scripts/short_qa.py": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.36425,
+    "ast_hash": "e8addac5c8b41ea5f1086a17fe6317b3",
+    "semantic_hash": "e8addac5c8b41ea5f1086a17fe6317b3"
+  },
+  "cartoon-3d-short/README.md": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.364251,
+    "ast_hash": "47b3d8eec835c8c3be570c187477e8aa",
+    "semantic_hash": "47b3d8eec835c8c3be570c187477e8aa"
+  },
+  "cartoon-3d-short/SKILL.md": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.364252,
+    "ast_hash": "ce9a309e0aa58082fd1a46049fcf3d8d",
+    "semantic_hash": "ce9a309e0aa58082fd1a46049fcf3d8d"
+  },
+  "cartoon-3d-short/references/STYLE_BIBLE.md": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642533,
+    "ast_hash": "5eac7955323da86518aaee08cef74d90",
+    "semantic_hash": "5eac7955323da86518aaee08cef74d90"
+  },
+  "cartoon-3d-short/references/reports/CONTEXT.md": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642542,
+    "ast_hash": "645e7da45c023015ed6a23c8488ad4a4",
+    "semantic_hash": "645e7da45c023015ed6a23c8488ad4a4"
+  },
+  "cartoon-3d-short/references/reports/characters.md": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642552,
+    "ast_hash": "6386647a5e05d80c55e6163565c5b8cf",
+    "semantic_hash": "6386647a5e05d80c55e6163565c5b8cf"
+  },
+  "cartoon-3d-short/references/reports/depth.md": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642561,
+    "ast_hash": "fc0e49e9e8e7f87db3eafa9ea195ceb3",
+    "semantic_hash": "fc0e49e9e8e7f87db3eafa9ea195ceb3"
+  },
+  "cartoon-3d-short/references/reports/grade.md": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642573,
+    "ast_hash": "991e9c54b4689e60f3150929cb18d7da",
+    "semantic_hash": "991e9c54b4689e60f3150929cb18d7da"
+  },
+  "cartoon-3d-short/references/reports/lighting.md": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642583,
+    "ast_hash": "b74babd108853314c98a0d005d5ddbd8",
+    "semantic_hash": "b74babd108853314c98a0d005d5ddbd8"
+  },
+  "cartoon-3d-short/references/reports/motion.md": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642592,
+    "ast_hash": "5a114983f4ae2fe0fe4ffcb44a7d8f92",
+    "semantic_hash": "5a114983f4ae2fe0fe4ffcb44a7d8f92"
+  },
+  "cartoon-3d-short/references/reports/outlines.md": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642604,
+    "ast_hash": "97c0c7f477fc772cccd94ce53d42e3bd",
+    "semantic_hash": "97c0c7f477fc772cccd94ce53d42e3bd"
+  },
+  "cartoon-3d-short/references/reports/textures.md": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642614,
+    "ast_hash": "40a20962600b93452d8da64e034e8e8b",
+    "semantic_hash": "40a20962600b93452d8da64e034e8e8b"
+  },
+  "cartoon-3d-short/templates/SCRIPT_example.md": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642623,
+    "ast_hash": "aea2dfddef0bfc70ea6bf89a3a0440bf",
+    "semantic_hash": "aea2dfddef0bfc70ea6bf89a3a0440bf"
+  },
+  "cartoon-3d-short/templates/audio/cues.md": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642638,
+    "ast_hash": "ebe0d866f98871ed5daa155848790ab2",
+    "semantic_hash": "ebe0d866f98871ed5daa155848790ab2"
+  },
+  "graphify/SKILL.md": {
+    "mtime": 1796185066.2062893,
+    "seen": 1796186676.3642647,
+    "ast_hash": "de4d027e15e71f2a027678d5db31a4e8",
+    "semantic_hash": "de4d027e15e71f2a027678d5db31a4e8"
+  },
+  "graphify/references/add-watch.md": {
+    "mtime": 1796185044.5203662,
+    "seen": 1796186676.364266,
+    "ast_hash": "c1f65eb4102ad515149303c7f296b718",
+    "semantic_hash": "c1f65eb4102ad515149303c7f296b718"
+  },
+  "graphify/references/exports.md": {
+    "mtime": 1796185044.5218751,
+    "seen": 1796186676.364267,
+    "ast_hash": "4aaedd826332b1af0c114f02f39e6c7a",
+    "semantic_hash": "4aaedd826332b1af0c114f02f39e6c7a"
+  },
+  "graphify/references/extraction-spec.md": {
+    "mtime": 1796185044.5218751,
+    "seen": 1796186676.364268,
+    "ast_hash": "0c5549ae612029d2de34196c159bc599",
+    "semantic_hash": "0c5549ae612029d2de34196c159bc599"
+  },
+  "graphify/references/github-and-merge.md": {
+    "mtime": 1796185044.5233903,
+    "seen": 1796186676.3642697,
+    "ast_hash": "cde13df085e4c492aeb7ba298a996d0d",
+    "semantic_hash": "cde13df085e4c492aeb7ba298a996d0d"
+  },
+  "graphify/references/hooks.md": {
+    "mtime": 1796185044.5233903,
+    "seen": 1796186676.364271,
+    "ast_hash": "c21eee36b3f335e4b1bdd6f5cb73b877",
+    "semantic_hash": "c21eee36b3f335e4b1bdd6f5cb73b877"
+  },
+  "graphify/references/query.md": {
+    "mtime": 1796185044.5249026,
+    "seen": 1796186676.364272,
+    "ast_hash": "209df1f5ef56fe44c09f5818207ac2fa",
+    "semantic_hash": "209df1f5ef56fe44c09f5818207ac2fa"
+  },
+  "graphify/references/transcribe.md": {
+    "mtime": 1796185044.5249026,
+    "seen": 1796186676.364273,
+    "ast_hash": "67b6a5fa6c0974e18f60db9f8932fbd8",
+    "semantic_hash": "67b6a5fa6c0974e18f60db9f8932fbd8"
+  },
+  "graphify/references/update.md": {
+    "mtime": 1796185044.5264153,
+    "seen": 1796186676.3642743,
+    "ast_hash": "9055a9ce9bb3bf9d8bfe0c6312f0acbe",
+    "semantic_hash": "9055a9ce9bb3bf9d8bfe0c6312f0acbe"
+  },
+  "cartoon-3d-short/references/frames/short01_0060.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642755,
+    "ast_hash": "8a30021cf07ec2b9f94e306d7f9c60ff",
+    "semantic_hash": "8a30021cf07ec2b9f94e306d7f9c60ff"
+  },
+  "cartoon-3d-short/references/frames/short01_0180.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642764,
+    "ast_hash": "2c218d571f9166478484b8829457cf48",
+    "semantic_hash": "2c218d571f9166478484b8829457cf48"
+  },
+  "cartoon-3d-short/references/frames/short02_0060.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642776,
+    "ast_hash": "30af6c4b74ff0344aabed259e41a44fc",
+    "semantic_hash": "30af6c4b74ff0344aabed259e41a44fc"
+  },
+  "cartoon-3d-short/references/frames/short02_0180.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642783,
+    "ast_hash": "046a2af13b74c908a86f489144a95d15",
+    "semantic_hash": "046a2af13b74c908a86f489144a95d15"
+  },
+  "cartoon-3d-short/references/frames/short03_0060.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642795,
+    "ast_hash": "187a875f761745ab19d6fdd36f9028f6",
+    "semantic_hash": "187a875f761745ab19d6fdd36f9028f6"
+  },
+  "cartoon-3d-short/references/frames/short03_0180.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642805,
+    "ast_hash": "6f73393374047685c3462bc05cfa04ae",
+    "semantic_hash": "6f73393374047685c3462bc05cfa04ae"
+  },
+  "cartoon-3d-short/references/frames/short04_0060.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642817,
+    "ast_hash": "199c73755b1991e140d03f1752c4ac90",
+    "semantic_hash": "199c73755b1991e140d03f1752c4ac90"
+  },
+  "cartoon-3d-short/references/frames/short04_0180.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642826,
+    "ast_hash": "bd0040f50f9853d10eda9d978e42cacb",
+    "semantic_hash": "bd0040f50f9853d10eda9d978e42cacb"
+  },
+  "cartoon-3d-short/references/frames/short05_0060.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642833,
+    "ast_hash": "9236bd08bbacae65c8dae46cc152c4cd",
+    "semantic_hash": "9236bd08bbacae65c8dae46cc152c4cd"
+  },
+  "cartoon-3d-short/references/frames/short05_0180.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642848,
+    "ast_hash": "905bc3b784fb13463afeb89d7224f891",
+    "semantic_hash": "905bc3b784fb13463afeb89d7224f891"
+  },
+  "cartoon-3d-short/references/frames/short06_0060.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642857,
+    "ast_hash": "b44edbbb6e8547cbd38e8d6299a9e147",
+    "semantic_hash": "b44edbbb6e8547cbd38e8d6299a9e147"
+  },
+  "cartoon-3d-short/references/frames/short06_0180.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.364287,
+    "ast_hash": "e28f68beeb3ab2c7ac966b21cfd56bc2",
+    "semantic_hash": "e28f68beeb3ab2c7ac966b21cfd56bc2"
+  },
+  "cartoon-3d-short/references/frames/short07_0060.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642883,
+    "ast_hash": "4eb89a5aaae9c6a5e7f940d0b7270667",
+    "semantic_hash": "4eb89a5aaae9c6a5e7f940d0b7270667"
+  },
+  "cartoon-3d-short/references/frames/short07_0180.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642895,
+    "ast_hash": "dd13c69b0dddf86a6fc203b0faba8347",
+    "semantic_hash": "dd13c69b0dddf86a6fc203b0faba8347"
+  },
+  "cartoon-3d-short/references/frames/short08_0060.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642907,
+    "ast_hash": "4d2be23bd6e89838e350ed2cb7b66114",
+    "semantic_hash": "4d2be23bd6e89838e350ed2cb7b66114"
+  },
+  "cartoon-3d-short/references/frames/short08_0180.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.364292,
+    "ast_hash": "0206df286851b56abac4b6d9d70ef6fa",
+    "semantic_hash": "0206df286851b56abac4b6d9d70ef6fa"
+  },
+  "cartoon-3d-short/references/frames/short09_0060.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642929,
+    "ast_hash": "4a2f1c9b25c172e7402768d700fe2b5a",
+    "semantic_hash": "4a2f1c9b25c172e7402768d700fe2b5a"
+  },
+  "cartoon-3d-short/references/frames/short09_0180.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642938,
+    "ast_hash": "572312c81c5bc0e442dced96e2978407",
+    "semantic_hash": "572312c81c5bc0e442dced96e2978407"
+  },
+  "cartoon-3d-short/references/frames/short10_0060.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.364295,
+    "ast_hash": "92378bf1b579c90f929fe059731231a1",
+    "semantic_hash": "92378bf1b579c90f929fe059731231a1"
+  },
+  "cartoon-3d-short/references/frames/short10_0180.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.364296,
+    "ast_hash": "8b82f51057e30f865841c94ed4a04e51",
+    "semantic_hash": "8b82f51057e30f865841c94ed4a04e51"
+  },
+  "cartoon-3d-short/references/frames/short11_0060.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642972,
+    "ast_hash": "061c5aa0b05c3fd05723d51620e549c2",
+    "semantic_hash": "061c5aa0b05c3fd05723d51620e549c2"
+  },
+  "cartoon-3d-short/references/frames/short11_0180.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642983,
+    "ast_hash": "9bcf2200b70b24b43a167b210edab49b",
+    "semantic_hash": "9bcf2200b70b24b43a167b210edab49b"
+  },
+  "cartoon-3d-short/references/frames/short12_0060.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3642995,
+    "ast_hash": "4803f4d28da6ede7f23c37f8a28ff018",
+    "semantic_hash": "4803f4d28da6ede7f23c37f8a28ff018"
+  },
+  "cartoon-3d-short/references/frames/short12_0180.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3643005,
+    "ast_hash": "f323c7bb65f99989d3c7572e96f1ec65",
+    "semantic_hash": "f323c7bb65f99989d3c7572e96f1ec65"
+  },
+  "cartoon-3d-short/references/frames/short13_0060.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3643017,
+    "ast_hash": "4bbda437b9b1d5ce92597ef794dcd048",
+    "semantic_hash": "4bbda437b9b1d5ce92597ef794dcd048"
+  },
+  "cartoon-3d-short/references/frames/short13_0180.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3643026,
+    "ast_hash": "436783c4ca46206332d48a88a0b9f56b",
+    "semantic_hash": "436783c4ca46206332d48a88a0b9f56b"
+  },
+  "cartoon-3d-short/references/frames/short14_0060.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3643036,
+    "ast_hash": "8b6c601f3c77b065a5410a06fdfcd66c",
+    "semantic_hash": "8b6c601f3c77b065a5410a06fdfcd66c"
+  },
+  "cartoon-3d-short/references/frames/short14_0180.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3643053,
+    "ast_hash": "a1222667f6ace52019f887a880d4b28d",
+    "semantic_hash": "a1222667f6ace52019f887a880d4b28d"
+  },
+  "cartoon-3d-short/references/frames/short15_0060.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3643062,
+    "ast_hash": "b6695efdaf45ae1c751880eb99acd31c",
+    "semantic_hash": "b6695efdaf45ae1c751880eb99acd31c"
+  },
+  "cartoon-3d-short/references/frames/short16_0060.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3643072,
+    "ast_hash": "33314d06684869ed4adaa3f5904cc174",
+    "semantic_hash": "33314d06684869ed4adaa3f5904cc174"
+  },
+  "cartoon-3d-short/references/frames/short16_0180.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.364308,
+    "ast_hash": "979dce1d1ce7e1c9e80488d282b132c5",
+    "semantic_hash": "979dce1d1ce7e1c9e80488d282b132c5"
+  },
+  "cartoon-3d-short/references/frames/short17_0060.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3643093,
+    "ast_hash": "5faa0d58e7b820e070359a03b7cdb5d1",
+    "semantic_hash": "5faa0d58e7b820e070359a03b7cdb5d1"
+  },
+  "cartoon-3d-short/references/frames/short18_0060.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3643105,
+    "ast_hash": "9c782f5e601df468677b985defa72f4a",
+    "semantic_hash": "9c782f5e601df468677b985defa72f4a"
+  },
+  "cartoon-3d-short/references/frames/short18_0180.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3643115,
+    "ast_hash": "6f0e18761f7a5675b5a4beedc66b73dc",
+    "semantic_hash": "6f0e18761f7a5675b5a4beedc66b73dc"
+  },
+  "cartoon-3d-short/references/frames/short19_0060.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3643126,
+    "ast_hash": "dcbe3152e30d9cc819a4d4f06fbd5557",
+    "semantic_hash": "dcbe3152e30d9cc819a4d4f06fbd5557"
+  },
+  "cartoon-3d-short/references/frames/short19_0180.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3643136,
+    "ast_hash": "09831671ad96839b2a343c6f9261000d",
+    "semantic_hash": "09831671ad96839b2a343c6f9261000d"
+  },
+  "cartoon-3d-short/references/frames/short20_0060.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3643146,
+    "ast_hash": "424a267452d2f7e4b0da121ebaffcaef",
+    "semantic_hash": "424a267452d2f7e4b0da121ebaffcaef"
+  },
+  "cartoon-3d-short/references/frames/short20_0180.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3643155,
+    "ast_hash": "0bd7b1561e5ced24d11954de97dc241d",
+    "semantic_hash": "0bd7b1561e5ced24d11954de97dc241d"
+  },
+  "cartoon-3d-short/references/sheets/short01_sheet.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3643177,
+    "ast_hash": "da059b5e6d1918cd0c0881b7147c45f2",
+    "semantic_hash": "da059b5e6d1918cd0c0881b7147c45f2"
+  },
+  "cartoon-3d-short/references/sheets/short02_sheet.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3643186,
+    "ast_hash": "4c192569908d1f9ab9e9ed58d162752e",
+    "semantic_hash": "4c192569908d1f9ab9e9ed58d162752e"
+  },
+  "cartoon-3d-short/references/sheets/short03_sheet.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3643198,
+    "ast_hash": "966dd2df4821e3fd609ae1db1aa88c70",
+    "semantic_hash": "966dd2df4821e3fd609ae1db1aa88c70"
+  },
+  "cartoon-3d-short/references/sheets/short04_sheet.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3643208,
+    "ast_hash": "78ea1c187f922d834976c384660d680f",
+    "semantic_hash": "78ea1c187f922d834976c384660d680f"
+  },
+  "cartoon-3d-short/references/sheets/short05_sheet.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3643217,
+    "ast_hash": "648740f4a43d282600bfce1e6cef82bc",
+    "semantic_hash": "648740f4a43d282600bfce1e6cef82bc"
+  },
+  "cartoon-3d-short/references/sheets/short06_sheet.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.364323,
+    "ast_hash": "d86efa64ebf54ee89a5bc65c704ab9b7",
+    "semantic_hash": "d86efa64ebf54ee89a5bc65c704ab9b7"
+  },
+  "cartoon-3d-short/references/sheets/short07_sheet.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3643239,
+    "ast_hash": "6e51bf127eb71ed0f10de93837462d87",
+    "semantic_hash": "6e51bf127eb71ed0f10de93837462d87"
+  },
+  "cartoon-3d-short/references/sheets/short08_sheet.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3643248,
+    "ast_hash": "ea6cf6c7320bf6bbb88b31ff33eee6c8",
+    "semantic_hash": "ea6cf6c7320bf6bbb88b31ff33eee6c8"
+  },
+  "cartoon-3d-short/references/sheets/short09_sheet.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.364326,
+    "ast_hash": "7f81b12c7cb401f76364fb1386611c94",
+    "semantic_hash": "7f81b12c7cb401f76364fb1386611c94"
+  },
+  "cartoon-3d-short/references/sheets/short10_sheet.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.364327,
+    "ast_hash": "094cfd6503d547fbcaadd1ba883fea02",
+    "semantic_hash": "094cfd6503d547fbcaadd1ba883fea02"
+  },
+  "cartoon-3d-short/references/sheets/short11_sheet.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.364328,
+    "ast_hash": "36d530fd38b41994173a062df6f64476",
+    "semantic_hash": "36d530fd38b41994173a062df6f64476"
+  },
+  "cartoon-3d-short/references/sheets/short12_sheet.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3643289,
+    "ast_hash": "b498269fdf983f6a7927b2164ae4cfdc",
+    "semantic_hash": "b498269fdf983f6a7927b2164ae4cfdc"
+  },
+  "cartoon-3d-short/references/sheets/short13_sheet.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.36433,
+    "ast_hash": "a4efa59fc53dafe48d6360bb5ea0ffb8",
+    "semantic_hash": "a4efa59fc53dafe48d6360bb5ea0ffb8"
+  },
+  "cartoon-3d-short/references/sheets/short14_sheet.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.364331,
+    "ast_hash": "893f69f21ddd0167e546aca939060439",
+    "semantic_hash": "893f69f21ddd0167e546aca939060439"
+  },
+  "cartoon-3d-short/references/sheets/short15_sheet.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3643317,
+    "ast_hash": "acaacf9dc073afe6cb6240b1f5f940a1",
+    "semantic_hash": "acaacf9dc073afe6cb6240b1f5f940a1"
+  },
+  "cartoon-3d-short/references/sheets/short16_sheet.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.364333,
+    "ast_hash": "b2a163d0112a080ff75f432fc6c1b94b",
+    "semantic_hash": "b2a163d0112a080ff75f432fc6c1b94b"
+  },
+  "cartoon-3d-short/references/sheets/short17_sheet.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3643339,
+    "ast_hash": "4636520dbd2f1d34d53dad848dc5ccd8",
+    "semantic_hash": "4636520dbd2f1d34d53dad848dc5ccd8"
+  },
+  "cartoon-3d-short/references/sheets/short18_sheet.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3643348,
+    "ast_hash": "75ffe810a84ed469d5925e3ac057946c",
+    "semantic_hash": "75ffe810a84ed469d5925e3ac057946c"
+  },
+  "cartoon-3d-short/references/sheets/short19_sheet.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.3643358,
+    "ast_hash": "3b703025214fc1fb49268ae43bf06318",
+    "semantic_hash": "3b703025214fc1fb49268ae43bf06318"
+  },
+  "cartoon-3d-short/references/sheets/short20_sheet.jpg": {
+    "mtime": 1793512614.0,
+    "seen": 1796186676.364337,
+    "ast_hash": "cb0cd132937ac84274525b628d58631d",
+    "semantic_hash": "cb0cd132937ac84274525b628d58631d"
+  }
+}
